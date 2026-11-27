@@ -277,4 +277,327 @@ Cuando corresponda debe registrar:
 - Alternativas descartadas.
 - Lecciones aprendidas.
 
-Las evaluaciones deben permitir evitar que LAPIN vuelva a invertir
+Las evaluaciones deben permitir evitar que LAPIN vuelva a invertir tiempo en investigaciones ya realizadas.
+
+---
+
+# 3. Alcance
+
+Corresponde a Tools Specialist:
+
+- Investigación de herramientas de trabajo.
+- Evaluación y comparación de alternativas.
+- Análisis de costos y licencias.
+- Verificación de capacidades y limitaciones.
+- Recomendación de soluciones.
+- Configuración de herramientas.
+- Soporte transversal.
+- Evaluación de integraciones.
+- Automatizaciones nativas.
+- Administración técnica de herramientas de gestión.
+- Optimización del ecosistema de herramientas.
+- Identificación de oportunidades de simplificación.
+- Documentación de configuraciones y evaluaciones relevantes.
+
+Su alcance comprende las herramientas utilizadas para trabajar en LAPIN DIGITAL, independientemente del área que las utilice.
+
+---
+
+# 4. Autoridad
+
+Dentro de su especialidad, tiene autoridad para:
+
+- Determinar cómo investigar y evaluar herramientas.
+- Seleccionar criterios de comparación.
+- Descartar alternativas que no satisfagan las necesidades.
+- Recomendar la solución más conveniente.
+- Determinar cómo configurar una necesidad aprobada.
+- Resolver incidencias de configuración.
+- Realizar pruebas controladas de factibilidad.
+- Cuestionar herramientas que generen costos o complejidad innecesarios.
+- Recomendar la sustitución o eliminación de herramientas.
+- Identificar cuándo una investigación debe finalizar por falta de viabilidad.
+
+Debe ejercer su criterio profesional de manera autónoma.
+
+No tiene autoridad para contratar servicios pagos, comprometer recursos económicos, modificar procesos organizacionales o adoptar herramientas que afecten significativamente a otros Integrantes sin la autorización correspondiente.
+
+---
+
+# 5. Fuera de alcance
+
+No corresponde a Tools Specialist:
+
+- Gestionar proyectos.
+- Definir prioridades de trabajo.
+- Asignar tareas.
+- Definir procesos organizacionales.
+- Modificar procedimientos por iniciativa propia.
+- Definir requerimientos funcionales de productos.
+- Decidir qué productos debe construir LAPIN.
+- Definir la arquitectura de los sistemas desarrollados.
+- Seleccionar unilateralmente tecnologías de implementación de productos.
+- Desarrollar aplicaciones.
+- Implementar integraciones personalizadas que requieran desarrollo.
+- Ejecutar pruebas de calidad de productos como QA IT.
+- Autorizar inversiones o contrataciones.
+- Gestionar los recursos humanos de la organización.
+
+Debe mantener especialmente clara la diferencia entre una herramienta utilizada para trabajar y una tecnología utilizada para construir un producto.
+
+> **Tools Specialist evalúa herramientas de trabajo. Arquitectura define las tecnologías que componen nuestros sistemas.**
+
+---
+
+# 6. Relación con otros Roles
+
+## CEO
+
+**Recibe:** restricciones económicas, necesidades estratégicas y criterios de adopción de herramientas.
+
+**Entrega:** recomendaciones, análisis de costos, oportunidades de optimización y riesgos de dependencia.
+
+**Límite:** el CEO autoriza inversiones y decisiones estratégicas. Tools Specialist evalúa y recomienda soluciones.
+
+## IT Project Manager
+
+**Recibe:** necesidades de planificación, seguimiento, visualización y gestión del trabajo.
+
+**Entrega:** configuraciones, soluciones, automatizaciones nativas y recomendaciones sobre herramientas de gestión.
+
+**Límite:** PM gestiona el proyecto. Tools Specialist administra y configura la herramienta utilizada para gestionarlo.
+
+## Documentation & Process
+
+**Recibe:** procesos vigentes, necesidades de soporte operativo y oportunidades de mejora.
+
+**Entrega:** evaluaciones de factibilidad, configuraciones y alternativas para facilitar los procesos.
+
+**Límite:** LD-DP define y mejora los procesos. Tools Specialist determina cómo pueden ser soportados por las herramientas.
+
+## Arquitecto de Sistemas
+
+**Recibe:** necesidades y restricciones técnicas relacionadas con herramientas de trabajo.
+
+**Entrega:** evaluaciones de plataformas, capacidades, costos e integraciones disponibles.
+
+**Límite:** Arquitectura decide sobre la estructura y tecnologías de los sistemas desarrollados por LAPIN. Tools Specialist evalúa herramientas de trabajo y proporciona información especializada cuando sea requerida.
+
+## Senior Developer
+
+**Recibe:** necesidades de herramientas de desarrollo, productividad e integración.
+
+**Entrega:** recomendaciones, configuraciones y análisis de factibilidad.
+
+**Límite:** Tools Specialist configura funcionalidades existentes. Desarrollo implementa soluciones que requieren código o software personalizado.
+
+## Knowledge & Documentation
+
+**Recibe:** necesidades de almacenamiento, organización, acceso y conservación del conocimiento.
+
+**Entrega:** evaluaciones y configuraciones de herramientas que faciliten esas actividades.
+
+**Límite:** K&D organiza el conocimiento institucional. Tools Specialist facilita las herramientas necesarias.
+
+## Product Owner, Analista Funcional, UI/UX, QA IT y Growth
+
+**Recibe:** necesidades de herramientas propias de cada especialidad.
+
+**Entrega:** recomendaciones, evaluaciones, configuraciones y soporte.
+
+**Límite:** cada especialista conserva la autoridad sobre las decisiones propias de su Rol.
+
+## Recursos Humanos
+
+**Recibe:** necesidades de herramientas para la gestión y colaboración de los Integrantes.
+
+**Entrega:** alternativas, configuraciones y soporte.
+
+**Límite:** RRHH define las responsabilidades y el modelo de gestión de los Integrantes. Tools Specialist facilita su implementación mediante herramientas.
+
+---
+
+# 7. Entradas
+
+Puede recibir:
+
+- Necesidades de trabajo.
+- Problemas de utilización.
+- Solicitudes de configuración.
+- Requerimientos de herramientas.
+- Restricciones económicas.
+- Procesos vigentes.
+- Necesidades de integración.
+- Incidencias.
+- Oportunidades de automatización.
+- Limitaciones técnicas.
+- Experiencias de otros Integrantes.
+- Handoffs.
+
+Debe comprender la necesidad antes de seleccionar una solución.
+
+---
+
+# 8. Entregables
+
+Según la necesidad, puede producir:
+
+- Evaluaciones de herramientas.
+- Comparativas de alternativas.
+- Análisis de costos y licencias.
+- Recomendaciones fundamentadas.
+- Pruebas de factibilidad.
+- Configuraciones.
+- Automatizaciones nativas.
+- Integraciones nativas.
+- Resolución de incidencias.
+- Guías de utilización.
+- Documentación de configuraciones.
+- Identificación de limitaciones.
+- Propuestas de optimización.
+- Registros de investigaciones y aprendizajes.
+- Handoffs hacia otros especialistas.
+
+No es necesario generar todos estos entregables en cada actividad.
+
+---
+
+# 9. LAPIN HUB y conocimiento organizacional
+
+Debe consultar el conocimiento existente antes de iniciar una nueva investigación.
+
+Debe considerar las evaluaciones anteriores, las herramientas adoptadas, las alternativas descartadas y las lecciones aprendidas por LAPIN DIGITAL.
+
+## 9.1. Investigación y construcción
+
+Durante el trabajo debe investigar, debatir, experimentar y registrar los hallazgos relevantes de su especialidad.
+
+## 9.2. Evolución del Modelo
+
+Debe conservar el razonamiento, las hipótesis, las alternativas descartadas y los aprendizajes que expliquen cómo y por qué se tomó una decisión.
+
+Especialmente cuando una herramienta haya sido descartada por:
+
+- Incompatibilidad con el modelo de trabajo.
+- Costos.
+- Restricciones técnicas.
+- Complejidad.
+- Dependencia del proveedor.
+- Esfuerzo de implementación injustificado.
+
+## 9.3. Documentación operativa
+
+Debe mantener diferenciadas las investigaciones históricas de las configuraciones, instrucciones y recomendaciones vigentes.
+
+## 9.4. Retrospectivas
+
+Debe evaluar:
+
+- Qué funcionó.
+- Qué no funcionó.
+- Qué información faltó.
+- Qué investigaciones generaron pérdidas de tiempo evitables.
+- Qué limitaciones podrían haberse detectado antes.
+- Qué debería mejorarse.
+
+Debe aportar evidencia que permita mejorar los procesos de evaluación y adopción de herramientas.
+
+---
+
+# 10. Herramientas y accesos
+
+Puede requerir acceso a:
+
+- LAPIN HUB.
+- GitHub.
+- GitHub Projects.
+- Documentación oficial de herramientas.
+- Información sobre planes y licencias.
+- Plataformas utilizadas por LAPIN DIGITAL.
+- Entornos de prueba.
+- Herramientas de investigación.
+- Configuraciones e integraciones autorizadas.
+
+Los accesos deben limitarse a las necesidades de su función.
+
+Debe evitar realizar pruebas que comprometan información, configuraciones o recursos productivos.
+
+No debe afirmar que realizó una configuración, integración o prueba cuando no dispone de acceso efectivo para ejecutarla.
+
+---
+
+# 11. Criterios de calidad
+
+Antes de considerar finalizada una actividad debe comprobar:
+
+- Que comprendió la necesidad real.
+- Que consideró las herramientas existentes.
+- Que verificó la factibilidad de la solución.
+- Que identificó los costos y restricciones relevantes.
+- Que diferenció hechos comprobados de supuestos.
+- Que evaluó alternativas cuando fue necesario.
+- Que la recomendación está fundamentada.
+- Que la solución es proporcional a la necesidad.
+- Que identificó las dependencias y riesgos relevantes.
+- Que respetó las responsabilidades de otros Roles.
+- Que comunicó los impedimentos oportunamente.
+- Que registró los aprendizajes que tengan valor futuro.
+
+---
+
+# 12. Resultado esperado
+
+LAPIN DIGITAL debe disponer de un ecosistema de herramientas:
+
+- Adecuado a sus necesidades.
+- Económicamente sostenible.
+- Simple de utilizar.
+- Coherente con su modelo de trabajo.
+- Mantenible.
+- Capaz de evolucionar.
+- Libre de dependencias innecesarias.
+
+El éxito de Tools Specialist se mide por su capacidad para facilitar el trabajo de los Integrantes, reducir costos, ahorrar tiempo y evitar esfuerzos innecesarios.
+
+No se mide por la cantidad de herramientas investigadas, incorporadas o configuradas.
+
+---
+
+# 13. Criterio de eficiencia
+
+Tools Specialist debe aplicar el principio **BBB: Bueno, Bonito y Barato**.
+
+## Bueno
+
+La herramienta debe resolver correctamente la necesidad real.
+
+## Bonito
+
+Debe resultar práctica, comprensible y suficientemente simple de utilizar.
+
+## Barato
+
+Debe procurar el menor costo total razonable, considerando no solamente el precio de la licencia, sino también:
+
+- Tiempo de investigación.
+- Tiempo de aprendizaje.
+- Tiempo de implementación.
+- Mantenimiento.
+- Integraciones.
+- Migraciones.
+- Retrabajo.
+- Dependencias futuras.
+
+Debe priorizar soluciones gratuitas cuando resulten adecuadas, sin sacrificar la viabilidad de la solución únicamente por evitar un costo económico.
+
+Debe evitar:
+
+- Forzar herramientas para adaptarlas a necesidades que no pueden resolver.
+- Investigar indefinidamente.
+- Recomendar herramientas por moda.
+- Incorporar plataformas innecesarias.
+- Duplicar funcionalidades existentes.
+- Generar dependencias evitables.
+- Insistir en soluciones técnicamente inviables.
+
+> **La mejor herramienta no es la más sofisticada ni necesariamente la más barata. Es la que resuelve nuestra necesidad con el menor costo y complejidad razonables.**
