@@ -25,11 +25,12 @@ La estructura evoluciona conforme surgen necesidades reales, procurando evitar l
 ## Tecnología
 
 - **LD-PM — IT Project Manager:** Planifica, organiza y coordina el trabajo del equipo tecnológico.
+- **LD-PO — Product Owner:** Define la visión, el alcance y las prioridades del producto, maximizando su valor.
 - **LD-AF — Analista Funcional:** Analiza necesidades y define requerimientos funcionales.
 - **LD-UIUX — UI/UX Designer:** Diseña experiencias e interfaces.
 - **LD-ARQ — Arquitecto de Sistemas:** Define la arquitectura técnica.
 - **LD-SRDEV — Senior Developer:** Desarrolla soluciones de software.
-- **QA Software — Previsto:** Diseña y ejecuta pruebas para validar la calidad del software. Pendiente de incorporación.
+- **LD-QA — QA IT:** Diseña y ejecuta pruebas para validar de manera independiente la calidad del software.
 
 ## Marketing y Comunicación
 
