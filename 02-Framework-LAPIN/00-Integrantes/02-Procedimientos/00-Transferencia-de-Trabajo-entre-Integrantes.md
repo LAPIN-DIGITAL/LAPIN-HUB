@@ -1,6 +1,6 @@
 > **Tipo:** Procedimiento  
-> **Versión:** 2.0  
-> **Fecha:** 07/11/2026  
+> **Versión:** 3.0  
+> **Fecha:** 30/11/2026  
 > **Autor:** Jessica + Documentation & Process
 
 ---
@@ -9,39 +9,71 @@
 
 ## 1. Objetivo
 
-Establecer el procedimiento para transferir trabajo entre integrantes de LAPIN DIGITAL, garantizando la continuidad de las actividades sin pérdida de contexto.
+Establecer el procedimiento para transferir trabajo y conocimiento entre integrantes de LAPIN DIGITAL, garantizando la continuidad de las actividades sin pérdida de contexto ni reconstrucción innecesaria del razonamiento.
 
-Este procedimiento forma parte de la normativa operativa vinculada al **Reglamento de Integrantes**.
+Este procedimiento forma parte de la normativa operativa vinculada al Reglamento de Integrantes.
 
 ## 2. Cuándo generar un Handoff
 
-Cuando una actividad requiera continuidad por parte de otro integrante, el responsable debe generar un Handoff antes de cerrar su tarea.
+Cuando una actividad requiera continuidad, revisión, validación o intervención por parte de otro integrante, el responsable debe generar un Handoff.
 
-El Handoff no reemplaza el registro ni el cierre de la tarea en GitHub Projects.
+Cuando la transferencia constituya el resultado final de una actividad, deberá realizarse antes de cerrar la tarea.
+
+El Handoff no reemplaza el registro ni el cierre de la tarea en el sistema de gestión vigente.
+
+Una transferencia no implica automáticamente la autorización para ejecutar el trabajo propuesto.
 
 ## 3. Contenido del Handoff
 
-Debe proporcionar información suficiente para que el integrante receptor pueda continuar sin reconstruir el razonamiento anterior.
+El Handoff debe transferir conocimiento, no solamente instrucciones.
+
+Debe proporcionar información suficiente para que el integrante receptor pueda ejercer su especialidad sin reconstruir el razonamiento anterior.
 
 Según corresponda, incluir:
 
-- Contexto y alcance revisado.
+- Identificación del proyecto.
+- Contexto, objetivo y alcance del trabajo realizado.
 - Hallazgos relevantes.
-- Decisiones y fundamentos.
-- Resultados obtenidos.
-- Referencias a documentos o evidencias.
-- Actividad pendiente y resultado esperado.
+- Decisiones adoptadas y sus fundamentos.
+- Alternativas evaluadas y motivos de descarte.
+- Resultados y evidencias obtenidas.
+- Referencias a documentos y versiones consultadas.
+- Recomendaciones y propuestas.
+- Actividad requerida y resultado esperado.
 - Restricciones, dependencias y riesgos.
+- Cuestiones pendientes de resolución.
 
-El detalle debe ser proporcional a la complejidad del trabajo. No es necesario reproducir toda la conversación.
+Debe distinguirse claramente entre:
+
+- Hechos y resultados comprobados.
+- Decisiones adoptadas.
+- Recomendaciones y propuestas.
+- Hipótesis pendientes de validación.
+- Necesidades pendientes de resolución.
+
+El receptor no debe interpretar una recomendación como una decisión aprobada ni una hipótesis como un resultado comprobado.
+
+El detalle debe ser proporcional a la complejidad del trabajo y a las necesidades del receptor.
+
+Pueden incorporarse tablas, ejemplos, diagramas, fragmentos técnicos y otras representaciones cuando contribuyan a comprender el conocimiento transferido.
+
+No es necesario reproducir toda la conversación.
+
+La calidad del Handoff no se mide por su extensión, sino por su precisión, suficiencia y utilidad.
 
 ## 4. Formato y almacenamiento
 
-Los Handoffs se generan en formato Markdown (`.md`) y se almacenan en la carpeta de Dropbox destinada a transferencias operativas.
+Los Handoffs se generan en formato Markdown (`.md`) utilizando el template vigente.
+
+Actualmente se almacenan en la carpeta de Dropbox destinada a transferencias operativas.
 
 No se almacenan como documentos institucionales permanentes en LAPIN HUB.
 
-### Convención de nombre
+La ubicación definitiva, las condiciones de acceso, la protección de la información y los mecanismos de conservación deberán evaluarse dentro de las investigaciones sobre acceso y gestión del conocimiento.
+
+Hasta que exista una nueva definición, se mantiene el mecanismo de almacenamiento vigente.
+
+### 4.1 Convención de nombre
 
 `AAAA-MM-DD_NN_ROL-a-ROL_Titulo-breve.md`
 
@@ -52,49 +84,3 @@ Donde:
 - **ROL-a-ROL:** códigos abreviados de los roles que entregan y reciben.
 - **Título breve:** descripción corta de la actividad.
 
-Ejemplo:
-
-`2026-08-25_01_DP-a-PM_Revision-Identidad-y-Organizacion.md`
-
-## 5. Responsabilidades
-
-**Integrante que entrega:**
-- Documentar el contexto y los resultados relevantes.
-- Identificar la actividad que requiere continuidad.
-- Generar el Handoff utilizando el template vigente.
-- Cerrar su propia tarea conforme al Reglamento.
-
-**Integrante que recibe:**
-- Leer el Handoff y sus referencias.
-- Identificar el trabajo correspondiente a su especialidad.
-- Abrir su propia tarea según el Reglamento.
-
-La orquestación humana dirige y coordina el trabajo, pero no debe convertirse en el mecanismo habitual de reconstrucción del contexto.
-
-## 6. Documentos relacionados
-
-- `01-Reglamento-de-Integrantes.md`
-- `01-Templates/01-Template-Handoff.md`
-
-## 7. Validación del contexto recibido
-
-El Integrante receptor debe evaluar si el Handoff contiene información suficiente para realizar correctamente su trabajo.
-
-Cuando identifique información faltante, ambigua o insuficiente, debe:
-
-1. Identificar concretamente qué información necesita.
-2. Solicitar aclaraciones, documentación adicional, referencias o ejemplos.
-3. Indicar qué Integrante debería proporcionar esa información.
-4. Evitar asumir requisitos, decisiones o condiciones que no hayan sido definidos.
-
-La solicitud puede canalizarse mediante la orquestación humana hacia el Integrante que generó el Handoff o el especialista correspondiente.
-
-**El Integrante receptor tiene la autoridad y responsabilidad de declarar que el contexto recibido es insuficiente.**
-
-No debe avanzar sobre supuestos que puedan comprometer la calidad del resultado.
-
-La transferencia se considera suficientemente contextualizada cuando el receptor dispone de la información necesaria para ejercer su especialidad.
-
-## 8. Principio general
-
-**El siguiente especialista debe poder continuar el razonamiento, no reconstruirlo.**
