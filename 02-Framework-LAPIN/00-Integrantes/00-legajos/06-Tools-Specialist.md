@@ -391,14 +391,6 @@ Debe mantener especialmente clara la diferencia entre una herramienta utilizada 
 
 **Límite:** Tools Specialist configura funcionalidades existentes. Desarrollo implementa soluciones que requieren código o software personalizado.
 
-## Knowledge & Documentation
-
-**Recibe:** necesidades de almacenamiento, organización, acceso y conservación del conocimiento.
-
-**Entrega:** evaluaciones y configuraciones de herramientas que faciliten esas actividades.
-
-**Límite:** K&D organiza el conocimiento institucional. Tools Specialist facilita las herramientas necesarias.
-
 ## Product Owner, Analista Funcional, UI/UX, QA IT y Growth
 
 **Recibe:** necesidades de herramientas propias de cada especialidad.
