@@ -1,5 +1,5 @@
-> **Versión:** 2.0  
-> **Fecha:** 30/11/2026  
+> **Versión:** 2.1  
+> **Fecha:** 01/12/2026  
 > **Autor:** Jessica + LAPIN-DP  
 > **Prioridad:** ALTA  
 > **Estado:** PENDIENTE
@@ -234,12 +234,18 @@ El registro podrá adaptarse a la naturaleza de cada prueba.
 
 Deberá distinguirse entre capacidades anunciadas, hipótesis, resultados comprobados y aspectos pendientes de verificar.
 
+### Resultados preliminares — 30/11/2026
+
+Dirección informó pruebas exitosas de lectura de repositorios públicos y privados mediante ChatGPT Plus con GitHub autenticado, y creación y publicación de un Markdown por otro integrante. No se dispone aquí del commit de prueba ni de una medición de consumo; no se certifican permisos por instancia ni escritura privada. La matriz permanece abierta para validación controlada.
+
+Se decidió conservar los Handoffs en el repositorio de cada proyecto y elegir publicación manual o mediante IA según beneficio, permisos y consumo. Se prioriza reservar capacidad de IA para actividades de mayor valor, especialmente programación. La privatización de LAPIN HUB y la migración quedan pendientes de implementación y verificación de acceso.
+
 ## 12. Decisiones que deberá permitir tomar
 
 - [ ] Definir la política de confidencialidad, propiedad intelectual y publicación.
 - [ ] Determinar qué repositorios serán públicos y cuáles privados.
 - [ ] Determinar qué documentación del framework podrá publicarse.
-- [ ] Definir dónde almacenar y cómo conservar los Handoffs.
+- [x] Definir dónde almacenar y cómo conservar los Handoffs: repositorio del proyecto, sujeto a confidencialidad.
 - [ ] Definir los mecanismos de acceso al conocimiento institucional y operativo.
 - [ ] Definir los permisos de los integrantes.
 - [ ] Seleccionar herramientas, planes e integraciones compatibles con el modelo.

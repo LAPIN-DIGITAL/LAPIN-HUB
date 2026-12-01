@@ -1,5 +1,5 @@
-> **Versión:** 2.0  
-> **Fecha:** 30/11/2026  
+> **Versión:** 2.1  
+> **Fecha:** 01/12/2026  
 > **Autor:** Jessica + LAPIN-DP
 
 ---
@@ -10,7 +10,7 @@
 
 Identificar las necesidades pendientes para alcanzar los objetivos de LAPIN HUB, independientemente de que exista una tarea planificada para resolverlas.
 
-**Estándar aplicable:** [Reglas de seguimiento de proyectos](../02-Framework-LAPIN/04-Estandares/00-Reglas-de-Seguimiento.md).
+**Estándar aplicable:** [Reglas de seguimiento de proyectos](../02-Framework-LAPIN/00-Integrantes/04-Estandares/00-Reglas-de-Seguimiento.md).
 
 ---
 
@@ -20,7 +20,6 @@ Identificar las necesidades pendientes para alcanzar los objetivos de LAPIN HUB,
 
 | Pendiente | Tipo | Estado | Prioridad | Referencias | Tareas vinculadas |
 |---|---|---|---|---|---|
-| Verificar las referencias documentales después de la reorganización del repositorio. | REVISION | PENDIENTE | SIN_DEFINIR | Repositorio completo | — |
 | Validar operativamente el estándar de seguimiento mediante experiencias reales. | VALIDACION | PENDIENTE | SIN_DEFINIR | Reglas de seguimiento | — |
 | Evaluar las alternativas técnicas de seguimiento, integración y automatización. | INVESTIGACION | PENDIENTE | ALTA | Checklist de evaluación de IA y GitHub | — |
 
@@ -29,6 +28,7 @@ Identificar las necesidades pendientes para alcanzar los objetivos de LAPIN HUB,
 | Pendiente | Tipo | Estado | Prioridad | Referencias | Tareas vinculadas |
 |---|---|---|---|---|---|
 | Evaluar las capacidades de las IA y agentes para acceder y operar sobre repositorios públicos y privados. | INVESTIGACION | PENDIENTE | ALTA | `00-Seguimiento-del-Proyecto/02-Checklist-de-Evaluacion-de-IA-y-GitHub.md` | — |
+| Privatizar LAPIN HUB y verificar el acceso de los integrantes autorizados. | IMPLEMENTACION | PENDIENTE | ALTA | Checklist de evaluación de IA y GitHub | — |
 | Definir las condiciones de visibilidad, confidencialidad y protección de los activos de LAPIN DIGITAL. | DEFINICION | PENDIENTE | ALTA | Checklist de evaluación de IA y GitHub | — |
 
 ## 2. Historia y evolución del modelo
@@ -78,8 +78,7 @@ Identificar las necesidades pendientes para alcanzar los objetivos de LAPIN HUB,
 
 | Pendiente | Tipo | Estado | Prioridad | Referencias | Tareas vinculadas |
 |---|---|---|---|---|---|
-| Construir el espacio de arquitectura del Framework LAPIN. | DEFINICION | PENDIENTE | SIN_DEFINIR | `02-Framework-LAPIN/` | — |
-| Definir los principios, criterios y estándares técnicos reutilizables del framework. | DEFINICION | PENDIENTE | SIN_DEFINIR | `02-Framework-LAPIN/` | — |
+| Revisar y validar la aplicación de los principios, criterios y estándares técnicos de Arquitectura. | DEFINICION | PENDIENTE | SIN_DEFINIR | `02-Framework-LAPIN/` | — |
 | Definir la estructura documental mínima común de los repositorios, respetando las particularidades de cada proyecto. | DEFINICION | PENDIENTE | SIN_DEFINIR | Sistema Documental | — |
 
 ### 3.4 Integrantes y organización del trabajo
@@ -88,11 +87,10 @@ Identificar las necesidades pendientes para alcanzar los objetivos de LAPIN HUB,
 |---|---|---|---|---|---|
 | Validar el desempeño de los roles mediante un proyecto real. | VALIDACION | PENDIENTE | SIN_DEFINIR | `02-Framework-LAPIN/00-Integrantes/` | — |
 | Verificar que no existan superposiciones ni vacíos de responsabilidades. | VALIDACION | PENDIENTE | SIN_DEFINIR | Legajos de roles | — |
-| Evaluar modelos flexibles de composición de equipos y combinación de competencias según las características del proyecto. | INVESTIGACION | PENDIENTE | SIN_DEFINIR | Modelo Organizacional | — |
 | Actualizar el contexto documental de los integrantes. | REVISION | PENDIENTE | SIN_DEFINIR | `02-Framework-LAPIN/00-Integrantes/` | — |
 | Validar la aplicación del Reglamento de Integrantes. | VALIDACION | PENDIENTE | SIN_DEFINIR | Reglamento de Integrantes | — |
 | Validar la utilización de los templates de trabajo. | VALIDACION | PENDIENTE | SIN_DEFINIR | Templates vigentes | — |
-| Validar la estructura organizacional mediante un proyecto real. | VALIDACION | PENDIENTE | SIN_DEFINIR | Organigrama y Modelo Organizacional | — |
+| Validar la estructura organizacional mediante un proyecto real. | VALIDACION | PENDIENTE | SIN_DEFINIR | Organigrama y Modelo Organizacional | #86 |
 
 ### 3.5 Contexto y gestión del conocimiento
 
@@ -103,13 +101,13 @@ Identificar las necesidades pendientes para alcanzar los objetivos de LAPIN HUB,
 | Validar el aislamiento efectivo del contexto de las instancias de IA dedicadas a cada proyecto. | VALIDACION | PENDIENTE | SIN_DEFINIR | Reglamento de Integrantes | — |
 | Definir mecanismos de inducción, inicialización y reinducción de integrantes. | DEFINICION | PENDIENTE | SIN_DEFINIR | Reglamento de Integrantes | — |
 | Implementar mecanismos de acceso seguro al conocimiento compartido. | IMPLEMENTACION | PENDIENTE | SIN_DEFINIR | Checklist de evaluación de IA y GitHub | — |
-| Validar la gestión del conocimiento y la mejora continua. | VALIDACION | PENDIENTE | SIN_DEFINIR | `02-Framework-LAPIN/03-Anexos/` | — |
+| Validar la gestión del conocimiento y la mejora continua. | VALIDACION | PENDIENTE | SIN_DEFINIR | `02-Framework-LAPIN/00-Integrantes/03-Anexos/` | — |
 
 ### 3.6 Comunicación y transferencias
 
 | Pendiente | Tipo | Estado | Prioridad | Referencias | Tareas vinculadas |
 |---|---|---|---|---|---|
-| Definir e implementar un medio de intercambio y conservación de Handoffs accesible y seguro. | IMPLEMENTACION | PENDIENTE | SIN_DEFINIR | Procedimiento de Transferencia y Checklist de evaluación de IA y GitHub | — |
+| Implementar el almacenamiento de Handoffs en el repositorio de cada proyecto y migrar los existentes una vez verificada la confidencialidad. | IMPLEMENTACION | PENDIENTE | SIN_DEFINIR | Procedimiento de Transferencia y Checklist de evaluación de IA y GitHub | — |
 | Validar la transferencia de trabajo entre integrantes, evaluando suficiencia del contexto, calidad de resultados, retrabajo e intervención humana. | VALIDACION | PENDIENTE | SIN_DEFINIR | Procedimiento de Transferencia y Template de Handoff | — |
 
 ### 3.7 Agentes, herramientas y automatización
@@ -138,9 +136,8 @@ Identificar las necesidades pendientes para alcanzar los objetivos de LAPIN HUB,
 
 | Pendiente | Tipo | Estado | Prioridad | Referencias | Tareas vinculadas |
 |---|---|---|---|---|---|
-| Actualizar el alcance de Oficina Virtual conforme a la nueva estructura de LAPIN HUB. | DEFINICION | PENDIENTE | SIN_DEFINIR | `03-Oficina-Virtual/00-Alcance-de-la-Fase-2.md` | — |
 | Completar y consolidar la identidad institucional de LAPIN DIGITAL. | DEFINICION | PENDIENTE | SIN_DEFINIR | `03-Oficina-Virtual/01-Identidad-Institucional/` | — |
-| Completar y consolidar el modelo organizacional de la empresa. | DEFINICION | PENDIENTE | SIN_DEFINIR | `03-Oficina-Virtual/02-Modelo-Organizacional/` | — |
+| Validar y ajustar el modelo organizacional mediante su aplicación. | DEFINICION | PENDIENTE | SIN_DEFINIR | `03-Oficina-Virtual/02-Modelo-Organizacional/` | — |
 | Construir la identidad visual de LAPIN DIGITAL. | DEFINICION | PENDIENTE | SIN_DEFINIR | `03-Oficina-Virtual/03-Identidad-Visual/` | — |
 
 ### 4.2 Sistema documental

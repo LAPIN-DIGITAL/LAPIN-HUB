@@ -1,6 +1,6 @@
 > **Tipo:** Procedimiento  
-> **Versión:** 3.0  
-> **Fecha:** 30/11/2026  
+> **Versión:** 3.1  
+> **Fecha:** 01/12/2026  
 > **Autor:** Jessica + Documentation & Process
 
 ---
@@ -65,13 +65,6 @@ La calidad del Handoff no se mide por su extensión, sino por su precisión, suf
 
 Los Handoffs se generan en formato Markdown (`.md`) utilizando el template vigente.
 
-Actualmente se almacenan en la carpeta de Dropbox destinada a transferencias operativas.
-
-No se almacenan como documentos institucionales permanentes en LAPIN HUB.
-
-La ubicación definitiva, las condiciones de acceso, la protección de la información y los mecanismos de conservación deberán evaluarse dentro de las investigaciones sobre acceso y gestión del conocimiento.
-
-Hasta que exista una nueva definición, se mantiene el mecanismo de almacenamiento vigente.
 
 ### 4.1 Convención de nombre
 
@@ -84,3 +77,12 @@ Donde:
 - **ROL-a-ROL:** códigos abreviados de los roles que entregan y reciben.
 - **Título breve:** descripción corta de la actividad.
 
+### 4.2 Almacenamiento y trazabilidad de Handoffs
+
+Los Handoffs se conservarán en el repositorio del proyecto al que pertenecen, centralizando el conocimiento y facilitando la continuidad del trabajo.
+
+Deberán mantener la nomenclatura establecida, identificar las tareas vinculadas y referenciar los Handoffs anteriores cuando corresponda.
+
+La publicación podrá realizarse manualmente o mediante integraciones con IA, considerando los permisos, el consumo tecnológico y el costo operativo.
+
+El acceso y almacenamiento deberán respetar las condiciones de confidencialidad del proyecto.

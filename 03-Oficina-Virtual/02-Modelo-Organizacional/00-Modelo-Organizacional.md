@@ -1,5 +1,5 @@
-**Versión:** 1.0
-**Fecha:** 30/11/2026
+**Versión:** 1.1
+**Fecha:** 01/12/2026
 **Autor:** Dirección + LD-DP
 
 # Modelo organizacional de LAPIN DIGITAL
@@ -109,3 +109,20 @@ Su evolución deberá responder a las necesidades de los proyectos, los resultad
 La eficacia de la organización se evaluará mediante resultados reales, considerando tanto la calidad del trabajo como el esfuerzo humano y tecnológico requerido.
 
 El objetivo es construir una organización profesional, flexible, eficiente y sostenible, sin incorporar complejidad que no aporte valor.
+
+## 10. Conformación de equipos de proyecto
+
+LAPIN DIGITAL dispone de un organigrama institucional único y de legajos que definen las competencias, responsabilidades y alcance de sus roles.
+
+Cada proyecto conforma su equipo de acuerdo con sus necesidades, sin reproducir necesariamente la estructura organizacional institucional.
+
+- No se establece una cantidad mínima ni máxima de integrantes.
+- No se requiere un organigrama particular por proyecto.
+- Los integrantes pueden asumir responsabilidades compatibles de diferentes especialidades.
+- La incorporación de especialistas se realiza progresivamente, cuando las necesidades del proyecto lo justifican.
+- Las instancias de IA mantienen su independencia por proyecto.
+- La modalidad de ejecución y revisión se determina según las características y riesgos de cada actividad.
+
+Los equipos pueden evolucionar durante todo el ciclo de vida del proyecto.
+
+**Los equipos se construyen alrededor de las necesidades del proyecto, no alrededor del organigrama institucional.**

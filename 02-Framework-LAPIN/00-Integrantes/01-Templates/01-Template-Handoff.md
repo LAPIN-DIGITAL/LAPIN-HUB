@@ -1,6 +1,6 @@
 > **Tipo:** Template  
-> **Versión:** 3.0  
-> **Fecha:** 30/11/2026  
+> **Versión:** 3.1  
+> **Fecha:** 01/12/2026  
 > **Autor:** Jessica + Documentation & Process
 
 ---
@@ -31,7 +31,8 @@ El documento debe permitir que el receptor ejerza su especialidad sin reconstrui
 **De:**  
 **Para:**  
 **Asunto:**  
-**Tarea de origen:**  
+**Tarea de origen (número y enlace, cuando exista):**  
+**Tareas relacionadas (número y enlace, cuando existan):**  
 
 ---
 
@@ -67,7 +68,7 @@ Distinguir claramente las propuestas, hipótesis y alternativas pendientes de ev
 
 Identificar los documentos, archivos, tareas, evidencias y recursos necesarios para continuar.
 
-Incluir sus rutas, enlaces y versiones cuando corresponda.
+Incluir enlaces directos a los documentos y Handoffs referenciados, sus rutas y versiones cuando corresponda.
 
 Indicar cualquier limitación de acceso conocida.
 
